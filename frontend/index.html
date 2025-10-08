@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GoCast — Weather Tracker</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background">
+    <div class="container">
+      <header class="header">
+        <div class="logo">
+          <div class="logo-icon">🌤️</div>
+          <h1>GoCast</h1>
+          <span class="subtitle">Weather Tracker</span>
+        </div>
+      </header>
+
+      <main class="main-card">
+        <div class="search-section">
+          <div class="search-container">
+            <div class="search-icon">🔍</div>
+            <input id="city" type="text" placeholder="Enter city name..." />
+            <button id="btn" class="search-btn">
+              <span class="btn-text">Get Weather</span>
+              <div class="btn-loader"></div>
+            </button>
+          </div>
+        </div>
+
+        <div class="weather-display" id="result"></div>
+
+        <div class="details-section">
+          <button class="toggle-btn" id="toggleBtn">
+            <span>View Details</span>
+            <div class="toggle-icon">▼</div>
+          </button>
+          <div class="json-container" id="jsonContainer">
+            <h4>Raw Data</h4>
+            <pre id="raw">(no data)</pre>
+          </div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <p>Powered by OpenWeatherMap API</p>
+      </footer>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

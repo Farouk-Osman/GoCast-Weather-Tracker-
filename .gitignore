@@ -1,0 +1,6 @@
+.apiConfig
+firstProgram.exe
+server.log
+*.log
+bin/
+tmp/
